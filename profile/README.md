@@ -23,6 +23,14 @@ the snowmobile industry.
 
 ## This GitHub organization
 
-Source code for internal Place Manufacturing projects. Project repositories
-are private and not publicly browsable; this profile is the only public
-repository.
+Source code and working notes for Place Manufacturing projects. The work here
+at the end of 2026:
+
+- **Website** — a rebuild of placemanufacturing.com, in progress
+- **Shop-floor software** — tools for the stations beside our CNC machines,
+  in use in the shop
+- **Office software** — quoting, job records and quality documents, in use
+- **Product software** — controls and engineering tools, in development
+
+Project repositories are private and not publicly browsable; this profile is
+the only public repository.
